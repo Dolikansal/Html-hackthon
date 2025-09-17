@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quizzes & Assignments | StudyConnect Hub</title>
+</head>
+<body>
+    <header>
+        <h1>StudyConnect Hub</h1>
+    <nav>
+        <a href="home.html">Home</a> |
+        <a href="subject.html">Subject</a> |
+        <a href="quizz.html">Quizz</a> |
+        <a href="schedual.html">Schedual</a> |
+        <a href="discussion.html">Discussion</a> |
+        <a href="contact.html">Contact</a>
+    </nav>
+        <hr>
+    </header>
+    <main>
+        <section>
+            <h2>Take Quizzes to Test Your Knowledge</h2>
+            <p>Practice quizzes help reinforce concepts in Programming Languages, DSA, DAA, and Operating Systems.</p>
+            
+            <article>
+                <h3>Sample Quiz Questions</h3>
+                <ul>
+                    <li><strong>Programming Languages:</strong> What is the difference between a compiler and an interpreter?</li>
+                    <li><strong>DSA:</strong> Explain the time complexity of binary search.</li>
+                    <li><strong>DAA:</strong> Describe the greedy algorithm approach with an example.</li>
+                    <li><strong>Operating Systems:</strong> What is a deadlock and how can it be avoided?</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Quiz Form</h3>
+                <form action="#" method="post">
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name" name="name" required><br><br>
+
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required><br><br>
+
+                    <fieldset>
+                        <legend>Programming Languages Question:</legend>
+                        <p>What does "polymorphism" mean in OOP?</p>
+                        <input type="radio" id="p1" name="proglang" value="a" required>
+                        <label for="p1">Ability of a function to take many forms</label><br>
+                        <input type="radio" id="p2" name="proglang" value="b">
+                        <label for="p2">Encapsulation of data</label><br>
+                        <input type="radio" id="p3" name="proglang" value="c">
+                        <label for="p3">Inheritance of properties</label><br>
+                    </fieldset><br>
+
+                    <fieldset>
+                        <legend>DSA Question:</legend>
+                        <p>Which data structure uses FIFO (First In First Out)?</p>
+                        <input type="radio" id="d1" name="dsa" value="queue" required>
+                        <label for="d1">Queue</label><br>
+                        <input type="radio" id="d2" name="dsa" value="stack">
+                        <label for="d2">Stack</label><br>
+                        <input type="radio" id="d3" name="dsa" value="tree">
+                        <label for="d3">Tree</label><br>
+                    </fieldset><br>
+
+                    <button type="submit">Submit Quiz</button>
+                </form>
+            </article>
+        </section>
+
+        <section>
+            <h2>Assignments Overview</h2>
+            <p>Keep track of your pending and submitted assignments. Submit before deadlines to get timely feedback!</p>
+
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Assignment Title</th>
+                        <th>Subject</th>
+                        <th>Description</th>
+                        <th>Deadline</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>OOP Classes and Objects</td>
+                        <td>Programming Languages</td>
+                        <td>Implement classes and create objects in Java</td>
+                        <td>September 26, 2025</td>
+                        <td>Pending</td>
+                    </tr>
+                    <tr>
+                        <td>Stack Implementation</td>
+                        <td>DSA</td>
+                        <td>Implement stack using array and linked list</td>
+                        <td>September 27, 2025</td>
+                        <td>Submitted</td>
+                    </tr>
+                    <tr>
+                        <td>Greedy Algorithms Worksheet</td>
+                        <td>DAA</td>
+                        <td>Solve practice problems using greedy method</td>
+                        <td>September 29, 2025</td>
+                        <td>Pending</td>
+                    </tr>
+                    <tr>
+                        <td>CPU Scheduling Simulation</td>
+                        <td>Operating Systems</td>
+                        <td>Write a simple FCFS scheduling program</td>
+                        <td>October 1, 2025</td>
+                        <td>Pending</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <article>
+                <h3>Submit Your Assignment</h3>
+                <form action="#" method="post">
+                    <label for="studname">Name:</label><br>
+                    <input type="text" id="studname" name="studname" required><br><br>
+
+                    <label for="studemail">Email:</label><br>
+                    <input type="email" id="studemail" name="studemail" required><br><br>
+
+                    <label for="assgtitle">Assignment Title:</label><br>
+                    <input type="text" id="assgtitle" name="assgtitle" required><br><br>
+
+                    <label for="subject">Subject:</label><br>
+                    <select id="subject" name="subject" required>
+                        <option value="">Select subject</option>
+                        <option value="Programming Languages">Programming Languages</option>
+                        <option value="DSA">DSA</option>
+                        <option value="DAA">DAA</option>
+                        <option value="Operating Systems">Operating Systems</option>
+                    </select><br><br>
+
+                    <label for="filedesc">File Link or Description:</label><br>
+                    <textarea id="filedesc" name="filedesc" rows="3" placeholder="Paste file link or describe your submission" required></textarea><br><br>
+
+                    <button type="submit">Submit Assignment</button>
+                </form>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2025 StudyConnect Hub. All rights reserved.</p>
+        <p>Building bridges for smarter, collaborative learning.</p>
+    </footer>
+</body>
+</html>
